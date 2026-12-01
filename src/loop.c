@@ -1,4 +1,4 @@
-#include "loop.h"
+#include "src/loop.h"
 
 void common_loop(void){
     char *line;
@@ -6,9 +6,9 @@ void common_loop(void){
     int status;
 
     do{
-        printf("~ ");
+        printf("* ");
         line = readline();
-        args = "";
+        args = split_line(line);
         status = 0;
 
     }

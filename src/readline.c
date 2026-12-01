@@ -1,7 +1,4 @@
-#pragma once 
-#define START_BUF_SIZE 1024
-#include <stdlib.h>
-#include <stdio.h>
+#include "src/linework.h"
 
 char *readline(void){
     int buffsize = START_BUF_SIZE;
@@ -31,7 +28,7 @@ char *readline(void){
             buffsize *= 2;
             line = (char *)realloc(line, buffsize);
             if (!line){
-                fprintf(stderr, "reallocate error");
+                fprintf(stderr, "reallocate error\n");
                 exit(EXIT_FAILURE);
             }
         }

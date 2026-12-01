@@ -1,4 +1,4 @@
 #pragma once
-#include "readline.h"
+#include "src/linework.h"
 
-void fadesh_loop(void);
+void common_loop(void);
