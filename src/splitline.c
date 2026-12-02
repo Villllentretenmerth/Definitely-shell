@@ -1,4 +1,4 @@
-#include "src/linework.h"
+#include "linework.h"
 
 char **split_line(char *line){
     int buffsize = TOKEN_SIZE, pos = 0;

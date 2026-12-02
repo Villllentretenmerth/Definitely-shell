@@ -1,4 +1,4 @@
 #pragma once
-#include "src/linework.h"
+#include "linework.h"
 
 void common_loop(void);

@@ -1,4 +1,4 @@
-#include "src/linework.h"
+#include "linework.h"
 
 char *readline(void){
     int buffsize = START_BUF_SIZE;

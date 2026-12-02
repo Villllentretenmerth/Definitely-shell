@@ -1,4 +1,5 @@
-#include "src/loop.h"
+#include "loop.h"
+#include "launch.h"
 
 void common_loop(void){
     char *line;
@@ -9,8 +10,11 @@ void common_loop(void){
         printf("* ");
         line = readline();
         args = split_line(line);
-        status = 0;
+        status = dsh_execute(args);
+        
 
+        free(line);
+        free(args);
     }
     while (status);
 }

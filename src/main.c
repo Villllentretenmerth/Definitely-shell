@@ -1,6 +1,8 @@
 #include <stdio.h>
+#include "loop.h"
 
 int main(int argc, char **argv){
-    fprintf(stdout, "%s", "Hello, world");
-    return 0;
+    common_loop();
+
+    return EXIT_SUCCESS;
 }
