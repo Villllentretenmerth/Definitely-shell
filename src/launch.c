@@ -2,6 +2,7 @@
 #include "launch.h"
 #include <string.h>
 #include <sys/wait.h>
+#include <stdlib.h>
 #include <stdio.h>
 
 int sh_launch(char **args){
@@ -41,7 +42,7 @@ int dsh_cd(char **args){
         fprintf(stderr, "expected args to \"cd\"\n");
     }
     else{
-        if(chdir(args[1] != 0)){
+        if(chdir(args[1]) != 0){
             perror("dsh");
         }
     }
@@ -50,7 +51,7 @@ int dsh_cd(char **args){
 }
 
 int dsh_help(char **args){
-    printf("These shell commands are defined internally:");
+    printf("These shell commands are defined internally:\n");
 
     for (int i = 0; i < dsh_cnt_builtins(); i++){
         printf("    %s\n", builtins[i]);

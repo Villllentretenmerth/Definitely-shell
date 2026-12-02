@@ -2,7 +2,7 @@
 
 char **split_line(char *line){
     int buffsize = TOKEN_SIZE, pos = 0;
-    char **tokens = (char *)malloc(buffsize * sizeof(char *));
+    char **tokens = (char **)malloc(buffsize * sizeof(char *));
     char *token;
 
     if (!tokens){
